@@ -25,8 +25,8 @@ const Footer = () => {
                     <a href="https://x.com/iamILIBID" className="footer_social-link" target='_blank' rel="noreferrer noopener">
                         <i className="bx bxl-twitter"></i>
                     </a>
-                    <a href="https://www.instagram.com/frai.dee/" className="footer_social-link" target='_blank' rel="noreferrer noopener">
-                        <i className="bx bxl-instagram"></i>
+                    <a href="https://github.com/Fred-Michael/" className="footer_social-link" target='_blank' rel="noreferrer noopener">
+                        <i className="bx bxl-github"></i>
                     </a>
                     <a href="https://www.linkedin.com/in/fredrick-okafor" className="footer_social-link" target='_blank' rel="noreferrer noopener">
                         <i className="bx bxl-linkedin"></i>
